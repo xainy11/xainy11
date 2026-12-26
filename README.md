@@ -53,9 +53,9 @@ now       →  making it faster, and hosting everything myself
 
 <div align="center">
 
-![Xainy11's GitHub stats](https://github-readme-stats-anassar12js-projects.vercel.app/api?username=xainy11&show_icons=true&hide_border=true&bg_color=0B0B0D&title_color=FF3D81&text_color=FFFFFF&icon_color=FF3D81&v=3)
+![Xainy11's GitHub stats](https://stats.xainy.me/api?username=xainy11&show_icons=true&hide_border=true&bg_color=0B0B0D&title_color=FF3D81&text_color=FFFFFF&icon_color=FF3D81&v=4)
 
-![Top Languages](https://github-readme-stats-anassar12js-projects.vercel.app/api/top-langs/?username=xainy11&layout=compact&hide_border=true&bg_color=0B0B0D&title_color=FF3D81&text_color=FFFFFF&icon_color=FF3D81&v=3)
+![Top Languages](https://stats.xainy.me/api/top-langs/?username=xainy11&layout=compact&hide_border=true&bg_color=0B0B0D&title_color=FF3D81&text_color=FFFFFF&icon_color=FF3D81&v=4)
 
 </div>
 
