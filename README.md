@@ -51,9 +51,9 @@ currently →  making the whole experience faster and more connected
 
 <div align="center">
 
-![Xainy11's GitHub stats](https://github-readme-stats-anassar12js-projects.vercel.app/api?username=xainy11&show_icons=true&hide_border=true&bg_color=0B0B0D&title_color=FF3D81&text_color=FFFFFF&icon_color=FF3D81)
+![Xainy11's GitHub stats](https://github-readme-stats-anassar12js-projects.vercel.app/api?username=xainy11&show_icons=true&hide_border=true&bg_color=0B0B0D&title_color=FF3D81&text_color=FFFFFF&icon_color=FF3D81&v=2)
 
-![Top Languages](https://github-readme-stats-anassar12js-projects.vercel.app/api/top-langs/?username=xainy11&layout=compact&hide_border=true&bg_color=0B0B0D&title_color=FF3D81&text_color=FFFFFF&icon_color=FF3D81)
+![Top Languages](https://github-readme-stats-anassar12js-projects.vercel.app/api/top-langs/?username=xainy11&layout=compact&hide_border=true&bg_color=0B0B0D&title_color=FF3D81&text_color=FFFFFF&icon_color=FF3D81&v=2)
 
 </div>
 
