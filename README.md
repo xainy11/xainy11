@@ -1,10 +1,10 @@
 <div align="center">
 
-  <img src="https://avatars.githubusercontent.com/u/198097221?v=4" width="150" alt="xainy11 profile photo" />
+  <img src="https://avatars.githubusercontent.com/u/198097221?v=4" width="150" alt="xainy11" />
 
   # Anas Sarhan
 
-  **Building Xainy — movies, TV, sports, live TV, anime, and music in one place.**
+  **Building [Xainy](https://www.xainy.me) — movies, TV, sports, live TV, anime & music in one place.**
 
   [![Xainy](https://img.shields.io/badge/Website-xainy.me-FF3D81?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.xainy.me)
   [![GitHub](https://img.shields.io/badge/GitHub-xainy11-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xainy11)
@@ -14,25 +14,26 @@
 
 ## About
 
-I'm a developer working across web and mobile media experiences. My main focus is **Xainy**, a streaming and entertainment platform built around discovery, playback, live events, and listening.
+I build media products end-to-end — interfaces, playback pipelines, realtime features, and the infra behind them. Most of my work lives in the Xainy ecosystem.
 
 ```text
-focus  →  web, android, media, realtime, and PWA experiences
-building →  Xainy web + native app + music companion extension
-currently →  making the whole experience faster and more connected
+focus     →  web, android, media, realtime, pwa
+building  →  xainy web · xainy native · music extension
+now       →  making it faster, and hosting everything myself
 ```
 
-## Featured Projects
+## Projects
 
 | Project | What it is | Stack |
 |:---|:---|:---|
-| [**Xainy Web**](https://github.com/xainy11/streamsxainy-site) | The main entertainment experience for movies, TV, sports, IPTV, anime, and music | React, TypeScript, Vite |
-| [**Xainy Native**](https://github.com/xainy11/streamsxainy-native) | Android/Kotlin companion for the Xainy ecosystem | Kotlin |
-| [**Xainy Music Extension**](https://github.com/xainy11/xainymusic-extension) | Companion browser extension for the music experience | JavaScript |
+| [**Xainy Web**](https://github.com/xainy11/streamsxainy-site) | The main entertainment experience — movies, TV, sports, IPTV, anime, music | React, TypeScript, Vite |
+| [**Xainy Native**](https://github.com/xainy11/streamsxainy-native) | Android companion for the Xainy ecosystem | Kotlin |
+| [**Xainy Music Extension**](https://github.com/xainy11/xainymusic-extension) | Browser extension powering the music bridge | JavaScript |
+| [**Readme Stats**](https://github.com/xainy11/github-readme-stats) | Self-hosted stats — the cards below run on my own Vercel | JavaScript |
 
 ## Tech
 
-### Frontend
+**Frontend**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -40,11 +41,12 @@ currently →  making the whole experience faster and more connected
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
 
-### Platform
+**Platform**
 
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 
 ## GitHub
@@ -57,8 +59,7 @@ currently →  making the whole experience faster and more connected
 
 </div>
 
-## Find me
+## Elsewhere
 
-- 🌐 [Xainy](https://www.xainy.me)
-- 💻 [GitHub](https://github.com/xainy11)
-- 📸 [Instagram](https://instagram.com/xainyx_)
+- 🌐 [xainy.me](https://www.xainy.me)
+- 📸 [@xainyx_](https://instagram.com/xainyx_)
